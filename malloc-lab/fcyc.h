@@ -1,4 +1,9 @@
 /*
+ * 한글 안내 주석
+ * - fcyc 측정 유틸리티 선언 파일입니다.
+ */
+
+/*
  * fcyc.h - prototypes for the routines in fcyc.c that estimate the
  *     time in CPU cycles used by a test function f
  * 

@@ -1,4 +1,9 @@
 /*
+ * 한글 안내 주석
+ * - 사이클 기반 성능 측정 샘플러 구현 파일입니다.
+ */
+
+/*
  * fcyc.c - Estimate the time (in CPU cycles) used by a function f 
  * 
  * Copyright (c) 2002, R. Bryant and D. O'Hallaron, All rights reserved.

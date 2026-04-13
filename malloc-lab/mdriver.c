@@ -1,3 +1,9 @@
+﻿/*
+ * ??? ??덇땀 雅뚯눘苑? * - malloc ?닌뗭겱???類λ????源낅뮟???????롫뮉 ??뺤뵬??苡????뵬??낅빍??
+ */
+
+// 筌?쑴???띾┛ ?袁る퉸???紐??癒?퐣 ?硫멸탢??뉙돱 ??롫퓠 extern ?怨몃선??
+
 /*
  * mdriver.c - CS:APP Malloc Lab Driver
  *
@@ -133,6 +139,9 @@ static void eval_libc_speed(void *ptr);
    of the student's malloc package in mm.c */
 static int eval_mm_valid(trace_t *trace, int tracenum, range_t **ranges);
 static double eval_mm_util(trace_t *trace, int tracenum, range_t **ranges);
+/*
+ * ??덇문 malloc ?닌뗭겱??筌ｌ꼶?????얜즲)??筌β돦???몃빍??
+ */
 static void eval_mm_speed(void *ptr);
 
 /* Various helper routines */
@@ -140,7 +149,10 @@ static void printresults(int n, stats_t *stats);
 static void usage(void);
 static void unix_error(char *msg);
 static void malloc_error(int tracenum, int opnum, char *msg);
-static void app_error(char *msg);
+/* ?좏뵆由ъ??댁뀡 ?ㅻ쪟 異쒕젰 ?⑥닔 */
+void app_error(char *msg);
+
+
 
 /**************
  * Main routine
@@ -170,7 +182,7 @@ int main(int argc, char **argv)
 	 */
 	while ((c = getopt(argc, argv, "f:t:hvVgal")) != EOF)
 	{
-		printf("getopt returned: %d\n", c); // 디버깅용 출력 추가
+		printf("getopt returned: %d\n", c); // ?遺얠쒔繹먮굞???곗뮆???곕떽?
 
 		switch (c)
 		{
@@ -741,6 +753,9 @@ static int eval_mm_valid(trace_t *trace, int tracenum, range_t **ranges)
  *   is always the high water mark of the heap.
  *
  */
+/*
+ * ??덇문 malloc ?닌뗭겱??筌롫뗀?덄뵳???곸뒠?쒖쥙???④쑴沅??몃빍??
+ */
 static double eval_mm_util(trace_t *trace, int tracenum, range_t **ranges)
 {
 	int i;
@@ -875,6 +890,9 @@ static void eval_mm_speed(void *ptr)
  *    libc malloc can run to completion on the set of traces.
  *    We'll be conservative and terminate if any libc malloc call fails.
  *
+ */
+/*
+ * libc malloc???類λ??源놁뱽 疫꿸퀣???곗쨮 野꺜??鍮??덈뼄.
  */
 static int eval_libc_valid(trace_t *trace, int tracenum)
 {

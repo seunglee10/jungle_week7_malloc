@@ -1,3 +1,8 @@
+/*
+ * 한글 안내 주석
+ * - CPU 사이클 카운터와 보정 타이머를 제공하는 구현 파일입니다.
+ */
+
 /* 
  * clock.c - Routines for using the cycle counters on x86, 
  *           Alpha, and Sparc boxes.
@@ -143,6 +148,9 @@ double get_counter()
  * haven't provided a Sparc version here.
  ***************************************************************/
 
+/*
+ * 카운터 시작 시점을 저장합니다.
+ */
 void start_counter()
 {
     printf("ERROR: You are trying to use a start_counter routine in clock.c\n");
@@ -151,6 +159,9 @@ void start_counter()
     exit(1);
 }
 
+/*
+ * 시작 시점 이후 경과 사이클 수를 반환합니다.
+ */
 double get_counter() 
 {
     printf("ERROR: You are trying to use a get_counter routine in clock.c\n");
@@ -249,6 +260,9 @@ static void callibrate(int verbose)
 
 static clock_t start_tick = 0;
 
+/*
+ * 보정 카운터 시작점을 기록합니다.
+ */
 void start_comp_counter() 
 {
     struct tms t;
@@ -260,6 +274,9 @@ void start_comp_counter()
     start_counter();
 }
 
+/*
+ * 오버헤드 보정된 사이클 값을 반환합니다.
+ */
 double get_comp_counter() 
 {
     double time = get_counter();

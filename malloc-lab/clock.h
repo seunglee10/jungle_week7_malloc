@@ -1,3 +1,8 @@
+/*
+ * 한글 안내 주석
+ * - 사이클 카운터 관련 함수 선언을 제공하는 헤더입니다.
+ */
+
 /* Routines for using cycle counter */
 
 /* Start the counter */

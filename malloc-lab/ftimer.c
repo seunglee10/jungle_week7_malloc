@@ -1,4 +1,9 @@
 /*
+ * 한글 안내 주석
+ * - itimer/gettimeofday 기반 시간 측정 구현 파일입니다.
+ */
+
+/*
  * ftimer.c - Estimate the time (in seconds) used by a function f 
  * 
  * Copyright (c) 2002, R. Bryant and D. O'Hallaron, All rights reserved.

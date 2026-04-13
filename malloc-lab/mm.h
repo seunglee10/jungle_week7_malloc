@@ -1,23 +1,25 @@
+/*
+ * 한글 안내 주석
+ * - malloc 패키지 인터페이스와 팀 정보 구조체 선언 파일입니다.
+ */
+
 #include <stdio.h>
 
-extern int mm_init (void);
-extern void *mm_malloc (size_t size);
-extern void mm_free (void *ptr);
+extern int mm_init(void);
+extern void *mm_malloc(size_t size);
+extern void mm_free(void *ptr);
 extern void *mm_realloc(void *ptr, size_t size);
 
-
-/* 
- * Students work in teams of one or two.  Teams enter their team name, 
- * personal names and login IDs in a struct of this
- * type in their bits.c file.
+/*
+ * 학생은 1~2인 팀으로 진행하며,
+ * 아래 구조체에 팀 이름/이름/ID 정보를 채워 넣습니다.
  */
 typedef struct {
-    char *teamname; /* ID1+ID2 or ID1 */
-    char *name1;    /* full name of first member */
-    char *id1;      /* login ID of first member */
-    char *name2;    /* full name of second member (if any) */
-    char *id2;      /* login ID of second member */
+    char *teamname; /* 팀 이름(ID1+ID2 또는 ID1) */
+    char *name1;    /* 첫 번째 팀원 이름 */
+    char *id1;      /* 첫 번째 팀원 로그인 ID */
+    char *name2;    /* 두 번째 팀원 이름(없으면 빈 문자열) */
+    char *id2;      /* 두 번째 팀원 로그인 ID(없으면 빈 문자열) */
 } team_t;
 
 extern team_t team;
-
